@@ -4,4 +4,4 @@ iContour Timeline
 | -------| ----------- | ------------------- |
 | Gather user requirements| Gather user requirements ||
 | WireFrame(low-fidelity)| Write a 'Process, Tools and Technology Plan': <br/> - Discuss about languages and stacks <br/> - Identify risks <br/> - Share tutorials or resources|
-| ||
+| WireFrame(low-fidelity)| Set up environments for frontend and backend (seperately)|
