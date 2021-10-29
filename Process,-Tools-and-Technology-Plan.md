@@ -1,4 +1,4 @@
-Frontend: ReactJS?
+Frontend: ReactJS? <br>
 Backend & Deployment: 
 
 |             Feature           |          Google cloud Platform         | Amazon AWS [example 8:04](https://youtu.be/JgwI22y_eFA)|
