@@ -6,7 +6,7 @@ Backend & Deployment:
 | 1. Login system: `Authentication`  | Firebase Authentication<br> [example](https://console.firebase.google.com/u/0/project/javacoffee-7f6a9/authentication/users) |  Amazon Cognito |
 | 2. Restrict user access to certain cases<br> 3. Save User Progress<br> | Firestore Database<br> [example](https://console.firebase.google.com/u/0/project/javacoffee-7f6a9/firestore/data/~2FUser~2FShKA9VKAb3fCSyBE7K8nEyXuBT32)|DynamoDB |
 | 4. Store pictures & videos | Firebase Storage | Bucket |
-| 5. Deployment ｜ Firebase Hosting | AWS Amplify |
+| 5. Deployment | Firebase Hosting | AWS Amplify |
 | - Cost | [Billing example](https://firebase.google.com/docs/firestore/billing-example) | [Billing example](https://www.linkedin.com/pulse/how-much-does-cost-host-websiteapp-aws-cloud-alfonso-valdes/)|
 
 Questions:
