@@ -1,12 +1,11 @@
 iContour Timeline
 
-| Design | Development | Estimated deadline  |
+| Week | Milestone | documentation |
 | -------| ----------- | ------------------- |
-| Gather user requirements| Gather user requirements ||
-| WireFrame(low-fidelity)<br/> User survey| Write a [Process, Tools and Technology Plan](https://github.com/ShirleyyFang/iContour/wiki/Process,-Tools-and-Technology-Plan) <br/> - Discuss about languages and stacks <br/> - Identify risks <br/> - Share tutorials or resources <br/> - Decide specific technical milestones|
-| WireFrame(low-fidelity)| Set up environments for frontend and backend (seperately)| |
-| WireFrame(low-fidelity) <br/> Have some components/features settled | Start coding | |
-| Iterations ... | Iterations ... ||
-| Prototype(high-fidelity) <br/> Provide details (e.g. colors, font-size, images) | Code on details ||
-| Rest.. | Testing and combine the frontend and the backend ||
+| Week1 | Gather user requirements ||
+| Week2 | Create a wireframe <br/> Decide on tech and stacks| [Process, Tools and Technology Plan](https://github.com/ShirleyyFang/iContour/wiki/Process,-Tools-and-Technology-Plan) |
+| Week3 | Iterate on wireframe <br/> Front-end environment set up|  |
+| Week4 | Iterations ... ||
+| Week5 | Code on details ||
+| Week6 | Testing and combine the frontend and the backend ||
 
